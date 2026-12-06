@@ -1,0 +1,6 @@
+{
+  "name": "جوال شونق ضايع؟",
+  "description": "محاكاة تفاعلية لهاتف آيفون بواجهة واتساب عربية من منظور أحمد مع خمس محادثات وإمكانية تخصيص صور العرض.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
